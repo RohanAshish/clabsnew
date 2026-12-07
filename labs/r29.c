@@ -2,8 +2,11 @@
 int main()
 {
 int myNumbers[] = { 25, 34,34,100};
-printf("%d", myNumbers[4]);
-
+int i;
+for (i=0; i<4; i++)
+{
+printf("%d\n", myNumbers[i]);
+}
 
 
 
